@@ -275,7 +275,7 @@ MonoBehaviour:
   jumpPower: 25
   allowedJumps: 2
   jumpDuration: 0.2
-  jumpEffect: {fileID: 0}
+  jumpEffect: {fileID: 3948779960936086715, guid: 55f584566c0a81249bf970f49e8fb68b, type: 3}
   passThroughLayers: []
   moveAction:
     m_Name: Move
